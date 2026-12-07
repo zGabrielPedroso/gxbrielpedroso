@@ -1,0 +1,13 @@
+PORTFOLIO - GABRIEL PEDROSO
+
+COMO ABRIR LOCALMENTE
+Descompacte o zip e de dois cliques em index.html. Funciona offline (Three.js e fontes estao na pasta).
+
+PRINTS REAIS DOS SITES (opcional)
+Salve um print de cada site e coloque em assets/ com os nomes:
+  assets/p8.jpg
+  assets/everaldo.jpg
+Eles substituem automaticamente a arte estilizada.
+
+PUBLICAR
+Envie a pasta inteira para Vercel, Cloudflare Pages ou Hostinger. Nao precisa de build.
